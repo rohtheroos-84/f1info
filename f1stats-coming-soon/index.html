@@ -21,7 +21,18 @@
 
     <nav>
       <a class="logo" href="/">F1 <span>Info</span></a>
-      <span class="status">IN DEVELOPMENT</span>
+      <div class="status" aria-label="In development">
+        <span class="start-lights" aria-hidden="true">
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+          <i></i>
+        </span>
+        <span class="status-copy">
+          <strong>IN DEVELOPMENT</strong>
+        </span>
+      </div>
     </nav>
 
     <section class="hero">
@@ -38,7 +49,10 @@
       </p>
 
       <div class="search-preview">
-        <span class="search-icon">⌕</span>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="5.75"></circle>
+          <path d="m15 15 4.25 4.25"></path>
+        </svg>
         <span>Who was the greatest wet-weather driver?</span>
         <span class="cursor"></span>
       </div>
