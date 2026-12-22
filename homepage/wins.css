@@ -1,0 +1,96 @@
+#answer { scroll-margin:24px; border-top:1px solid var(--rule); padding:36px 0 64px; outline:none }
+#answer h2 { color:white; font:bold clamp(36px,6vw,94px)/1 Arial; text-transform:none; letter-spacing:-.07em; margin:18px 0 }
+#answer button { padding:16px 0; border-bottom:1px solid var(--rule) }
+#answer button:hover, #answer summary:hover { color:#ff5848 }
+#answer p:not(.kicker), #answer li { color:#bbb; line-height:1.55; max-width:80ch; margin:10px 0; font-size:15px }
+#answer a { color:inherit; text-underline-offset:3px }
+#answer>details a { display:block; margin:12px 0 }
+#answer summary { cursor:pointer; padding:10px 0 }
+.lanes { display:grid; grid-template-columns:1fr 1fr; margin:10px 0 24px }
+.lanes>div { min-width:0; padding-right:8%; color:#ff3926 }
+.lanes>div+div { border-left:1px solid var(--rule); padding:0 0 0 8%; color:#eee }
+.lanes h3 { color:#eee; font-size:clamp(19px,2.4vw,38px); letter-spacing:-.05em; overflow-wrap:anywhere }
+.lanes strong { font:italic bold clamp(64px,10vw,148px)/1 Arial; letter-spacing:-.085em }
+.lanes summary { display:flex; gap:12px; align-items:center; border-top:1px solid var(--rule) }
+.lanes time, .lanes b { color:#ddd; font:14px monospace }
+.lanes span { display:flex; flex:1; gap:3px; transform:skew(-18deg) }
+.lanes i { height:22px; width:4.6%; background:currentColor }
+.lanes ul { list-style:none }
+.lanes details[open] { background:#161616 }
+@media(max-width:650px) {
+  .lanes summary { gap:5px }
+  .lanes span { gap:1px }
+  .lanes time,.lanes b { font-size:12px }
+  .lanes h3 { min-height:2.5em }
+  #answer .lanes p { font-size:12px }
+}
+#notice { line-height:1.5; color:#ccc; overflow-wrap:anywhere }
+
+/* Season sequence */
+.season { --hot:#ff3926 }
+#answer .season h2 { font-size:clamp(44px,7.8vw,128px); text-wrap:balance }
+#answer .season h2.many { font-size:clamp(28px,4vw,60px) }
+.summary { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 14px; color:#ccc; font-size:clamp(16px,1.6vw,22px) }
+.summary strong { color:var(--hot); font:italic bold clamp(30px,4vw,64px) Arial; letter-spacing:-.065em }
+.rounds { display:grid; grid-template-columns:repeat(var(--rounds),1fr); gap:4px; margin:36px 8px 24px }
+#answer .rounds button {
+  flex-direction:column; justify-content:space-between; min-width:0; min-height:102px;
+  background:#262626; transform:skew(-7deg); padding:12px 0; color:white; border:none;
+  font:12px monospace
+}
+#answer .rounds button.highlight { background:#da200e }
+.rounds button>* { transform:skew(7deg) }
+.rounds b { font:bold 12px/1.2 Arial; max-width:32px; letter-spacing:-.04em }
+#answer .rounds button[aria-pressed=true] { box-shadow:0 5px 0 #fff; transform:translateY(-7px) skew(-7deg) }
+#answer .rounds button:is(:hover,:focus-visible) { outline:2px solid white; outline-offset:1px }
+.race-detail { border-left:3px solid var(--hot); padding:4px 0 4px 20px }
+.race-detail small { color:#ff6555; letter-spacing:1.2px }
+.race-detail h3 { font-size:clamp(26px,3.3vw,54px); letter-spacing:-.055em; margin:6px 0 }
+.race-detail div { font-size:clamp(17px,1.75vw,25px) }
+#answer .race-detail p { margin-bottom:0 }
+#answer .season .legend { margin:20px 0 30px; font-size:14px }
+.season details { border-top:1px solid var(--rule); padding:6px 0 }
+.season ol { padding-left:26px }
+@media(max-width:1200px) {
+  .rounds { grid-template-columns:repeat(auto-fit,minmax(52px,1fr)); row-gap:14px }
+  #answer .rounds button { min-height:78px }
+}
+@media(max-width:730px) {
+  .rounds { grid-template-columns:repeat(6,1fr); margin-inline:4px }
+  #answer .rounds button { min-height:62px; padding:7px 0 }
+  .rounds b { font-size:11px }
+}
+#answer .season h2 { padding-bottom:0 }
+#answer .season>p:not(.legend,.kicker) { color:#eee; font-size:clamp(17px,1.6vw,22px); margin-top:16px }
+#answer .rounds button.highlight b { text-decoration:underline; text-underline-offset:3px }
+
+/* Condition Finder */
+.finder-lead { font-size:clamp(20px,2.5vw,38px); letter-spacing:-.04em }
+.finder-lead b,.finder li b { color:#ff513e }
+#answer .finder .unresolved { color:#ffd3a8 }
+.finder figure { margin:32px 0 }
+.finder figcaption { font-size:14px; line-height:1.5; color:#ccc }
+.grid-plot {
+  height:clamp(170px,20vw,270px); margin:28px 15px 18px 48px; position:relative;
+  background:linear-gradient(transparent var(--cut),#ff3926 var(--cut),#ff392625 calc(var(--cut) + 1px),#ff392608)
+}
+.grid-plot:before { content:""; position:absolute; left:var(--cursor); height:100%; border-left:1px dashed #aaa }
+.grid-plot span { position:absolute; width:100%; border-top:1px solid #ffffff1c; font:12px/0 monospace; text-indent:-40px; color:#bbb }
+.grid-plot i { display:grid; place-items:center; position:absolute; width:9px; height:9px; background:#ccc; border-radius:50%; transform:translate(-50%,-50%) }
+.grid-plot i.match { background:#ff3926; border-radius:0; transform:translate(-50%,-50%) rotate(45deg); width:12px; height:12px }
+.grid-plot i.unknown { background:#080808; color:#ffd3a8; font:bold 14px/1 Arial }
+.grid-plot i.selected { outline:2px solid white; outline-offset:4px; z-index:1 }
+.finder input[type=range] { width:calc(100% - 47px); margin-left:40px; height:36px; accent-color:var(--red); cursor:pointer }
+.finder input:focus-visible { outline:2px solid white }
+.finder-controls { display:grid; grid-template-columns:44px 1fr 44px; text-align:center; align-items:center; gap:10px; margin-top:12px }
+.finder-controls small { color:#ff6757 }
+.finder-controls h3 { font-size:clamp(23px,3vw,42px); letter-spacing:-.045em; margin:6px 0 }
+#answer .finder-controls button { justify-content:center; border:1px solid #555; padding:0; height:44px; font-size:24px }
+.finder-controls button:disabled { opacity:.35; cursor:default }
+.finder details { border-top:1px solid var(--rule); padding:6px 0 }
+.finder ol,.finder ul { padding-left:26px }
+@media(max-width:500px) {
+  .grid-plot i { width:6px; height:6px }
+  .grid-plot i.match { width:9px; height:9px }
+  .finder-controls small { letter-spacing:1px }
+}
