@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F1 Info — Explore Formula 1 history</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="wins.css">
+  <script type="module" src="search.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./" class="logo">F1 <span>Info</span></a>
+    <div class="status"><span aria-hidden="true"></span>In development</div>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="eras.svg" alt="A vintage white and red racing car alongside a modern red single-seater, seen from above">
+      <div class="copy">
+        <p class="kicker">Formula 1 history &amp; statistics</p>
+        <h1>Ask Formula 1 <span>anything<span>.</span></span></h1>
+        <form role="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input aria-label="Ask a Formula 1 question" aria-describedby="notice" placeholder="Who won more races, Fangio or Lewis Hamilton?" required>
+          <button aria-label="Submit question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+        </form>
+        <p id="notice" role="status">Local preview · Career duels, season win leaders and wins from outside the top 10.</p>
+      </div>
+    </section>
+    <section id="answer" tabindex="-1" aria-label="Race wins story" hidden></section>
+    <section aria-labelledby="examples">
+      <h2 id="examples">Try a question</h2>
+      <a class="example" href="duel.html"><small>01</small><span>Who won a greater share of their starts, Fangio or Hamilton?</span><strong>Read duel</strong></a>
+      <a class="example" href="youngest.html"><small>02</small><span>How did the youngest World Championship race winner record change?</span><strong>Read story</strong></a>
+      <button class="example"><small>03</small><span>Who won more races, Ayrton Senna or Alain Prost?</span></button>
+      <button class="example"><small>04</small><span>Which driver won the most World Championship races in 1988?</span></button>
+      <button class="example"><small>05</small><span>Who won from outside the top 10 in 2024?</span></button>
+    </section>
+  </main>
+  <footer>Unofficial Formula 1 fan project</footer>
+</body>
+</html>
