@@ -1,0 +1,50 @@
+* { box-sizing:border-box; margin:0; padding:0 }
+:root { --red:#ff2713; --rule:#303030; color-scheme:dark }
+body { background:#080808; color:#f5f5f5; font-family:"Helvetica Neue",Arial,sans-serif; width:min(88%,1440px); margin:auto }
+header, .status, form, button, .kicker { display:flex; align-items:center }
+header { height:86px; justify-content:space-between; border-bottom:1px solid var(--rule) }
+.logo { font:bold 26px Arial; letter-spacing:-1.6px; color:inherit; text-decoration:none }
+.logo span, h1 span span, .kicker { color:var(--red) }
+.status, .kicker, h2, footer, small { font:bold 11px Arial; text-transform:uppercase; letter-spacing:2px }
+.status, footer { color:#aaa; font-size:10px; letter-spacing:1.5px }
+.status span { width:7px; height:7px; background:var(--red); border-radius:50%; box-shadow:11px 0 var(--red),22px 0 var(--red),33px 0 var(--red),44px 0 var(--red); margin-right:58px }
+.hero { position:relative; padding:clamp(78px,8vw,138px) 0 }
+img { position:absolute; height:100%; width:59%; right:-6.8%; top:0; object-fit:cover; object-position:center; mask-image:linear-gradient(90deg,transparent,black 30%),linear-gradient(transparent,black 10%,black 78%,transparent); mask-composite:intersect }
+.copy { position:relative; width:57% }
+.kicker { gap:12px }
+.kicker:before { content:""; width:32px; height:2px; background:currentColor }
+h1 { font: bold min(7.65vw,125px)/.91 Arial; letter-spacing:-.079em; margin:26px 0 48px }
+h1>span { display:block; color:transparent; -webkit-text-stroke:1.5px #ddd; letter-spacing:-.055em }
+h1 span span { -webkit-text-stroke:0 }
+form { padding:9px 9px 9px 22px; gap:16px; background:#171717; border:1px solid #555; border-radius:9px; box-shadow:0 12px 36px #0007 }
+form:focus-within { border-color:var(--red) }
+svg { flex:none; width:24px; fill:none; stroke:currentColor; stroke-width:1.8 }
+form>svg { color:#aaa }
+input,button { background:none; border:0; color:inherit; font:inherit }
+input { flex:1; min-width:0; outline:none; font-size:clamp(16px,1.32vw,21px) }
+input::placeholder { color:#aaa }
+button { cursor:pointer }
+form button { width:52px; height:52px; justify-content:center; background:#ed200c; border-radius:5px }
+form button:hover { background:var(--red) }
+#notice { color:#aaa; margin-top:14px; font-size:13px }
+h2 { padding-bottom:18px; color:#bbb }
+.example { width:100%; text-align:left; padding:21px 0; gap:26px; border-top:1px solid var(--rule); font-size:clamp(18px,1.65vw,26px); letter-spacing:-.025em; line-height:1.3 }
+small { color:var(--red) }
+.example:after { content:"↗"; margin-left:auto; color:#aaa }
+.example:hover, .example:hover:after { color:#ff594a }
+footer { padding:36px 0; border-top:1px solid var(--rule) }
+@media(max-width:800px) {
+  header { height:68px }
+  .status { font-size:9px; letter-spacing:1px }
+  .hero { padding:44px 0 }
+  .copy { width:100% }
+  h1 { font-size:13.3vw; margin:18px 0 55vw }
+  img { width:110%; height:57vw; top:calc(78px + 23vw); right:-6%; object-position:50% 49%; mask-image:linear-gradient(transparent,black 25%,black 75%,transparent) }
+  form { gap:9px; padding:7px 7px 7px 12px }
+  form button { height:44px; width:44px }
+  .example { gap:14px }
+  .kicker { font-size:10px; letter-spacing:1.5px }
+}
+a.example { display:flex; align-items:center; text-decoration:none; color:inherit }
+.example strong { margin-left:auto; font:bold 11px Arial; letter-spacing:1px; color:#ff523f; text-transform:uppercase }
+a.example:after { margin-left:0; color:var(--red) }
