@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The youngest winner · Record progression | F1 Info</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="youngest.css">
+  <script type="module" src="youngest.mjs"></script>
+</head>
+<body>
+<header><a class="logo" href="./">F1 <span>Info</span></a><a href="./#examples">← Back to questions</a></header>
+<main>
+  <p class="kicker">Record progression &nbsp; / &nbsp; 1950–2025</p>
+  <h1>The youngest <span>winner<span>.</span></span></h1>
+  <p id="status" role="status">Loading World Championship results…</p>
+  <noscript>Record unavailable. This preview needs JavaScript to calculate the progression.</noscript>
+  <article hidden>
+    <p class="lead">In just 17 days, three drivers held the record for youngest World Championship race winner. Then in 1952, a 22-year-old at Indianapolis set a record that lasted more than half a century.</p>
+    <figure>
+      <div id="line" aria-hidden="true"></div>
+      <figcaption>Age at victory, in years. Each drop marks a younger winner. The first three wins appear almost vertical at this scale. <a href="#holders">See all eight holders ↓</a></figcaption>
+    </figure>
+    <h2 id="holders">From 43 to 18</h2>
+    <ol></ol>
+  </article>
+  <section>
+    <h2>How we traced the record</h2>
+    <p><b>Scope.</b> All 1,149 World Championship rounds from 13 May 1950 through 7 December 2025. This includes the 11 Indianapolis 500s from 1950–60 because they counted toward the championship, even though they ran under different rules. Excluding them would change the sequence. Sprints and non-championship races are outside this story.</p>
+    <p><b>Winners.</b> We joined race dates to every first-place result by race ID and to birth dates by permanent driver ID. For the three shared victories we evaluated both credited drivers together. Only the youngest could lower the record. None of those races did.</p>
+    <p><b>Age.</b> We compare calendar dates in whole days, ignoring time of day. The first race sets the mark. Only a strictly younger winner replaces it. We display completed years plus days since the last birthday. The line shows elapsed days divided by 365.2425 for a continuous year scale.</p>
+    <p><b>Data.</b> Adapted from <a href="https://github.com/f1db/f1db/releases/tag/v2025.24.0">F1DB v2025.24.0</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The <a href="winners.json">local extract</a> contains race IDs, dates, events and winner IDs, with names and birth dates for 115 winners. It includes the CSV archive checksum. This is a fixed snapshot. The dates reflect the database, with no adjustment for changes in competitive conditions.</p>
+    <p><b>Cross-checks.</b> The eight record wins and ages agree with <a href="https://www.statsf1.com/en/statistiques/pilote/victoire/age.aspx">STATS F1’s winners by age</a>, which links to individual races and driver profiles. See also Formula 1’s <a href="https://www.formula1.com/en/results/1950/races/96/indianapolis-500/race-result">1950 Indianapolis result</a> and <a href="https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv">Fangio biography</a>. We checked the record setters individually, not every historical result.</p>
+  </section>
+</main>
+<footer>Unofficial Formula 1 fan project</footer>
+</body>
+</html>

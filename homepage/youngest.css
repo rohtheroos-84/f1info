@@ -1,0 +1,39 @@
+body { max-width:1100px }
+a { color:inherit; text-underline-offset:4px }
+a:hover { color:#ff594a }
+header a:last-child { font-size:14px; color:#ccc; text-decoration:none }
+main { padding:48px 0 }
+h1 { margin:22px 0; font-size:min(8.25vw,102px) }
+h1>span { display:inline }
+p, figcaption { max-width:74ch; color:#bbb; line-height:1.55 }
+.lead { font-size:clamp(18px,1.6vw,23px); color:#ddd; max-width:67ch }
+figure { margin:26px 0 65px }
+#line svg { width:100%; display:block; stroke:none; font:12px monospace; fill:#aaa }
+.duration { font:italic bold clamp(35px,7vw,98px) Arial; letter-spacing:-.075em; fill:white }
+.caption { font:bold 10px Arial; letter-spacing:1.6px; fill:#ff624f }
+.end { fill:white; font:bold 13px Arial }
+figcaption { font-size:14px; margin-top:14px; max-width:none }
+figcaption a { white-space:nowrap; color:white }
+h2 { font:bold clamp(32px,5vw,60px) Arial; letter-spacing:-.06em; color:white; text-transform:none }
+ol { list-style:none; margin:12px 0 60px 7px; border-left:2px solid var(--red) }
+li { display:grid; position:relative; grid-template-columns:24% 1fr auto; align-items:baseline; padding:22px 0 22px 4%; border-top:1px solid var(--rule); gap:9px }
+li:before { content:""; position:absolute; left:-7px; top:32px; width:12px; height:12px; background:var(--red); border-radius:50%; box-shadow:0 0 0 5px #080808 }
+li:last-child:before { background:white }
+li p { grid-column:2/-1; max-width:60ch }
+time, li span { font-size:14px; color:#ccc }
+h3, strong { font-size:clamp(22px,3vw,42px); letter-spacing:-.055em; margin-bottom:4px }
+small { font-size:.55em; letter-spacing:0; text-transform:none }
+section p+p { margin-top:16px }
+@media(max-width:720px) {
+  main { padding:32px 0 }
+  .kicker { letter-spacing:1px; font-size:10px }
+  h1 { font-size:13.1vw }
+  h1>span { display:block }
+  li { grid-template-columns:1fr auto; padding-left:18px }
+  time,li p { grid-column:1/-1 }
+  li:before { top:25px }
+  li p { font-size:15px }
+  .caption { font-size:9px; letter-spacing:1px }
+}
+small { margin-left:.16em; color:#ff5441 }
+.duration, .caption { paint-order:stroke; stroke:#080808; stroke-width:4px }
