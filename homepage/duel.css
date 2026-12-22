@@ -1,0 +1,46 @@
+body { max-width:1120px }
+a { color:inherit; text-underline-offset:4px }
+header a:last-child { color:#bbb; font-size:14px; text-decoration:none }
+a:hover { color:#ff5343 }
+main { padding-top:clamp(34px,4vw,64px) }
+h1 { font-size:min(8.4vw,107px); margin:20px 0; letter-spacing:-.07em }
+h1>span { display:inline }
+em { color:var(--red); font-size:.48em; letter-spacing:-.09em; vertical-align:middle }
+p, figcaption { line-height:1.55; color:#bbb; max-width:76ch }
+.lead { font-size:clamp(18px,1.75vw,24px); color:#eee; letter-spacing:-.025em }
+figure { margin:34px 0 12px }
+.controls { display:flex; gap:26px; border-bottom:1px solid var(--rule) }
+.controls button { color:#aaa; padding:10px 0 14px; border-bottom:3px solid transparent; font-weight:bold }
+button[aria-pressed=true], button:hover { color:white; border-color:var(--red) }
+.lane { display:grid; grid-template-columns:1fr auto; align-items:center; margin:26px 0 0 }
+.lane b,h3 { font-size:clamp(18px,2.2vw,30px); letter-spacing:-.04em }
+.lane p { font-size:14px; margin-top:3px }
+.lane strong { font:bold clamp(36px,5vw,70px)/1 Arial; letter-spacing:-.075em }
+.track { grid-column:1/-1; margin:12px 4px 0; transform:skew(-18deg); background:#2a2a2a; height:28px; position:relative }
+.track i { display:block; height:100%; background:linear-gradient(90deg,#ad1203,var(--red)) }
+.track:after { content:""; position:absolute; inset:0; background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 2px),#080808 calc(25% - 2px) 25%) }
+.axis { display:flex; justify-content:space-between; color:#aaa; font:12px monospace; margin:10px 0 20px }
+figcaption { font-size:14px }
+.note { margin-bottom:38px }
+.note b { color:white }
+section { padding:38px 0; border-top:1px solid var(--rule) }
+h2 { font:bold clamp(30px,4vw,52px) Arial; text-transform:none; letter-spacing:-.06em; color:white }
+.driver { margin:32px 0 }
+.years { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0 }
+.years button { position:relative; gap:2px; padding:8px 1px 22px; border-bottom:2px solid transparent; color:#aaa; min-width:36px }
+.years button:is(:hover,[aria-pressed=true]) { border-color:var(--red); color:white }
+.years span { position:absolute; bottom:4px; font:11px monospace }
+.years i { width:4px; height:28px; background:#404040 }
+.years .win { background:var(--red) }
+.years .shared { background:white }
+output { font-size:15px }
+section p+p { margin-top:16px }
+@media(max-width:650px) {
+  h1 { font-size:19vw }
+  h1>span { display:block }
+  .kicker { font-size:9px; letter-spacing:1px }
+  .lane strong { font-size:9vw }
+  .lane b { font-size:4.6vw }
+  .track { height:20px }
+  .years i { width:3px }
+}

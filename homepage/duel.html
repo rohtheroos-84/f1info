@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fangio vs Hamilton · Win share | F1 Info</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="duel.css">
+  <script type="module" src="duel.mjs"></script>
+</head>
+<body>
+<header><a href="./" class="logo">F1 <span>Info</span></a><a href="./#examples">← Back to questions</a></header>
+<main>
+  <p class="kicker">Driver duel &nbsp; / &nbsp; As of 7 December 2025</p>
+  <h1>Fangio <em>vs</em> <span>Hamilton</span></h1>
+  <p class="lead">Hamilton won more Grands Prix. Fangio won nearly half the races he started.</p>
+  <figure>
+    <div class="controls" role="group" aria-label="Compare drivers by">
+      <button aria-pressed="true" data-mode="share">Win share</button>
+      <button aria-pressed="false" data-mode="wins">Total wins</button>
+    </div>
+    <div id="plot"></div>
+    <figcaption aria-live="polite"></figcaption>
+  </figure>
+  <p class="note">Win share is <b>not era-normalized.</b> It doesn’t account for car advantage, reliability, competition or calendar length. It can’t tell us who was better.</p>
+  <section>
+    <h2>Every start, in order</h2>
+    <p>Each mark is one Grand Prix start. Red marks a win, white a shared win. Select a season to see the numbers.</p>
+    <div id="history"></div>
+    <p>Two white marks tell a story about the rules of Fangio’s day. He shared victory with Luigi Fagioli in France in 1951 and Luigi Musso in Argentina in 1956. Each counts as one full win for Fangio and adds no extra start.</p>
+  </section>
+  <section id="sources">
+    <h2>How we counted</h2>
+    <p>World Championship Grands Prix through Abu Dhabi 2025. Hamilton’s career is cut off there. We divide credited wins by starts, multiply by 100 and round only for display. Retirements and post-start disqualifications count as starts. Entries without a start and sprints are excluded.</p>
+    <p>Fangio has 58 result rows but only 51 distinct races. For both drivers, each race has one starting record. We counted first places across all rows, including shared drives. The counts match F1DB’s driver totals. This check covers only these two drivers.</p>
+    <p>Adapted from <a href="https://github.com/f1db/f1db/releases/tag/v2025.24.0">F1DB v2025.24.0</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We filtered the driver and Grand Prix result CSVs by driver ID, grouped race IDs by season and calculated percentages. <a href="duel-data.mjs">View the subset and archive checksum</a>.</p>
+    <p>Independent checks agree at the cutoff. See STATS F1 for Fangio’s <a href="https://www.statsf1.com/en/juan-manuel-fangio/grand-prix.aspx">starts</a> and <a href="https://www.statsf1.com/en/juan-manuel-fangio/victoire.aspx">wins</a>, Hamilton’s <a href="https://www.statsf1.com/en/lewis-hamilton/grand-prix.aspx">starts through Abu Dhabi 2025</a> and <a href="https://www.statsf1.com/en/lewis-hamilton/victoire.aspx">wins through 2025</a>, and Formula 1’s <a href="https://www.formula1.com/en/latest/article/f1s-one-win-wonders-how-many-do-you-remember.ACFv9zfw3goSK4FrEDz28">account of the shared victories</a>. Live lists may include later races.</p>
+  </section>
+</main>
+<footer>Unofficial Formula 1 fan project</footer>
+</body>
+</html>

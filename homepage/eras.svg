@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640">
+<defs>
+  <linearGradient id="red">
+    <stop stop-color="#460301"/><stop offset=".09" stop-color="#e51e06"/><stop offset=".23" stop-color="#ff6249"/><stop offset=".32" stop-color="#ff2c10"/><stop offset=".6" stop-color="#d80d00"/><stop offset=".89" stop-color="#750000"/><stop offset="1" stop-color="#280000"/>
+  </linearGradient>
+  <linearGradient id="white">
+    <stop stop-color="#444"/><stop offset=".2" stop-color="#fff"/><stop offset=".6" stop-color="#e4e2dd"/><stop offset="1" stop-color="#686560"/>
+  </linearGradient>
+  <linearGradient id="rubber" x2="0" y2="1">
+    <stop stop-color="#050505"/><stop offset=".25" stop-color="#252526"/><stop offset=".42" stop-color="#444"/><stop offset=".6" stop-color="#161616"/><stop offset="1" stop-color="#000"/>
+  </linearGradient>
+  <linearGradient id="road">
+    <stop stop-color="#080808"/><stop offset=".48" stop-color="#2c2423"/><stop offset=".7" stop-color="#551209"/><stop offset="1" stop-color="#080808"/>
+  </linearGradient>
+  <filter id="grain"><feTurbulence baseFrequency=".75" numOctaves="3" stitchTiles="stitch"/></filter>
+  <g id="wheel">
+    <rect width="35" height="71" rx="7" fill="url(#rubber)" stroke="#000" stroke-width="2"/>
+    <path d="M2 9v49M32 9v49" stroke="#999" opacity=".32"/>
+    <path d="M1 21v21" stroke="#e3220a"/>
+  </g>
+  <g id="gear">
+    <path d="M-65 75L0 45 65 75 0 98ZM-65 356L0 316 65 356 0 385ZM-66 362H66M-65 69H65" fill="none" stroke="#080808" stroke-width="6"/>
+    <path d="M-65 73L0 43 65 73M-65 354L0 314 65 354" stroke="#888" fill="none"/>
+    <use href="#wheel" transform="translate(-92 28) scale(1.3 1.2)"/>
+    <use href="#wheel" transform="translate(47 28) scale(1.3 1.2)"/>
+    <use href="#wheel" x="-91" y="315"/><use href="#wheel" x="56" y="315"/>
+    <path d="M-58 0H58V40H-58Z" fill="url(#rubber)" stroke="#000" stroke-width="3"/>
+    <path d="M-58 3H58M-58 30H58" stroke="#888"/>
+    <path d="M-59 0v45M59 0v45" stroke="#ed2311" stroke-width="4"/>
+  </g>
+  <g id="helmet">
+    <ellipse rx="18" ry="31" fill="#090909"/>
+    <circle r="13" fill="url(#white)"/>
+    <path d="M-12 3Q0 11 12 3" fill="none" stroke="#13151a" stroke-width="5"/>
+  </g>
+</defs>
+<g transform="translate(405 320) rotate(36)">
+  <path fill="url(#road)" d="M-440-650H440V650H-440Z"/>
+  <path stroke="#ec240b" stroke-width="28" opacity=".45" d="M70-650V650M236-650V650"/>
+  <path stroke="#ff3416" d="M53-650V650M92-650V650M252-650V650M-208-650V650M-32-650V650"/>
+  <path stroke="#fff" opacity=".18" d="M49-650V650M99-650V650M-192-650V650M-48-650V650M270-650V650M-215-650V650"/>
+  <g transform="translate(-117 -250) scale(.87)">
+    <use href="#gear"/>
+    <path fill="url(#rubber)" d="M-26 40H26V166H-26Z"/>
+    <path fill="url(#white)" d="M-18 74H18L64 148V254L27 262 19 381 76 397V423H-76V397L-19 381-27 262-64 254V148Z"/>
+    <path fill="url(#red)" d="M-18 55H18L57 145 0 203-57 145ZM-19 370L0 341 19 370 17 422H-17Z"/>
+    <path d="M-24 186V263L-60 254V239ZM24 186V263L60 254V239Z" fill="#141414"/>
+    <rect x="-21" y="154" width="42" height="137" rx="21" fill="url(#white)"/>
+    <use href="#helmet" y="231"/>
+    <path stroke="#111" stroke-width="4" d="M-75 395v34M75 395v34M-73 405h54M73 405H19"/>
+  </g>
+  <g transform="translate(147 -168)">
+    <path fill="#080808" d="M-40 35H40L52 111H73V282H-73V111H-52Z"/>
+    <use href="#gear"/>
+    <path d="M-88 396Q0 367 88 396V437Q0 414-88 437Z" fill="url(#rubber)" stroke="#888"/>
+    <path d="M-88 406Q0 377 88 406M-88 418Q0 389 88 418" fill="none" stroke="#000" stroke-width="6"/>
+    <path d="M-88 388V439M88 388V439" stroke="#ff2814" stroke-width="5"/>
+    <path fill="url(#red)" d="M-14 46H14Q18 146 59 160L66 234 28 254 17 325 10 419Q0 431-10 419L-17 325-28 254-66 234-59 160Q-18 146-14 46"/>
+    <path fill="#160200" d="M-60 226L-29 219  -34 247-57 240ZM60 226L29 219 34 247 57 240Z"/>
+    <path fill="url(#red)" d="M-6 54H6L27 190 23 267 0 319-23 267-27 190Z"/>
+    <path fill="#170200" d="M-13 177H13L0 160Z"/>
+    <use href="#helmet" y="220"/>
+    <path d="M-22 210Q-32 249 0 256Q32 249 22 210M0 254V235" stroke="#111" fill="none" stroke-width="6"/>
+    <path d="M-22 210Q-32 249 0 256Q32 249 22 210" stroke="#999" fill="none"/>
+    <path stroke="#111" stroke-width="4" d="M-47 255H47"/>
+    <path stroke="#ff3416" stroke-width="8" d="M-51 255h13M51 255H38"/>
+    <path stroke="#fff" stroke-width="3" d="M-12 323h24M-10 372h20"/>
+  </g>
+</g>
+<path filter="url(#grain)" opacity=".115" d="M0 0H760V640H0Z"/>
+</svg>
