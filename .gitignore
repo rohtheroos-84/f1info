@@ -1,0 +1,13 @@
+# Local operating system files
+.DS_Store
+Thumbs.db
+
+# Dependencies, test output and logs
+node_modules/
+coverage/
+*.log
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
